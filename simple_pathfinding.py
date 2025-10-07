@@ -1,3 +1,11 @@
+"""
+MIT License
+
+Copyright (c) 2025 Subhrasameerdash
+
+See the LICENSE file for full license text.
+"""
+
 import pygame
 import sys
 import math

@@ -72,3 +72,9 @@ python simple_pathfinding.py
 ```bash
 python advanced_pathfinding.py
 ```
+
+---
+
+## License
+
+This project is released under the MIT License. See the `LICENSE` file for details.
